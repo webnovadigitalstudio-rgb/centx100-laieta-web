@@ -86,12 +86,79 @@ h2{font-size:clamp(2rem,4.4vw,3.3rem)}
 .chan small{display:block;color:var(--muted)}
 .foot{background:#16261e;color:#c9d3c8;border:0}
 .foot .brand img{filter:invert(1);height:52px}
+.eyebrow,h3.mini,.mdd .date,.chan svg{color:#8a5a14}
+/* Premi */
+.award{background:#f0c27a;color:#1d1a12;padding:clamp(48px,7vw,90px) 0}
+.award .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,64px);align-items:center}
+@media (max-width:860px){.award .wrap{grid-template-columns:1fr}}
+.award img{border-radius:18px;aspect-ratio:1;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.award h2{font-size:clamp(2.2rem,5vw,3.8rem)}
+.award .eyebrow{color:#1d1a12}
+/* Plats */
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:860px){.dishes{grid-template-columns:1fr 1fr;gap:10px}}
+.dish{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.dish img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.dish figcaption{padding:14px 16px 16px;font-weight:600;line-height:1.35}
+.dish figcaption span{display:block;font-weight:400;color:var(--muted);font-size:.9rem;margin-top:2px}
+@media (max-width:560px){.dish figcaption span{display:none}}
+/* Esmorzars */
+.esm .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:start}
+@media (max-width:900px){.esm .wrap{grid-template-columns:1fr}}
+.esm img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;width:100%;position:sticky;top:90px}
+@media (max-width:900px){.esm img{position:static;aspect-ratio:4/3}}
+.star{background:var(--green);color:#efe9da;border-radius:16px;padding:22px 24px;margin:22px 0}
+.star b{display:block;font-family:var(--font-display);font-size:1.4rem;color:#fff;margin-bottom:4px}
+.list2{columns:2;column-gap:32px;padding:0;margin:0;list-style:none}
+.list2 li{break-inside:avoid;padding:9px 0;border-bottom:1px dashed var(--line)}
+@media (max-width:560px){.list2{columns:1}}
+h3.mini{font-family:var(--font-body);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#8a5a14;margin:26px 0 8px}
+/* Brunch i nit */
+.night{background:#16261e;color:#dfe6dc}
+.night h2,.night h3{color:#fff}
+.night .lead{color:#b8c4b9}
+.brunch{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,4vw,48px);align-items:start;margin-bottom:clamp(56px,8vw,90px)}
+@media (max-width:900px){.brunch{grid-template-columns:1fr}}
+.bcard{background:#f5f2ea;color:var(--ink);border-radius:20px;padding:28px}
+.bcard .pp{font-family:var(--font-display);font-size:2.6rem;color:var(--green);line-height:1}
+.bcard ol{padding-left:1.2em;margin:16px 0 0}
+.bcard li{margin:10px 0}
+.bcard li small{display:block;color:var(--muted)}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:900px){.cats{grid-template-columns:1fr}}
+.cat{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px;background:rgba(255,255,255,.03)}
+.cat h3{font-size:1.35rem;margin-bottom:10px;color:#f0c27a}
+.cat p{margin:0 0 10px;font-size:.95rem;color:#c9d3c8;line-height:1.45}
+.cat p b{color:#fff;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.92rem;background:var(--surface)}
+.night .chips span{background:transparent;border-color:rgba(255,255,255,.2);color:#e8eee6}
+/* Grups */
+.pp-table{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}
+@media (max-width:640px){.pp-table{grid-template-columns:1fr 1fr}}
+.pp-table div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.pp-table b{display:block;font-family:var(--font-display);font-size:1.9rem;color:var(--green)}
+.pp-table span{font-size:.88rem;color:var(--muted)}
+.year{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+@media (max-width:900px){.year{grid-template-columns:1fr 1fr}}
+.year div{border-top:3px solid var(--accent);padding-top:12px}
+.year b{display:block;font-family:var(--font-display);font-size:1.2rem}
+.year span{color:var(--muted);font-size:.93rem}
+/* Qui som */
+.us{background:var(--surface);border-block:1px solid var(--line)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;counter-reset:p}
+@media (max-width:860px){.pillars{grid-template-columns:1fr}}
+.pillars div{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--bg)}
+.pillars div::before{counter-increment:p;content:"0" counter(p);font-family:var(--font-display);font-size:2rem;color:var(--accent);display:block;margin-bottom:6px}
+.big-num{display:flex;gap:28px;flex-wrap:wrap;margin-top:24px}
+.big-num div b{display:block;font-family:var(--font-display);font-size:2.6rem;color:var(--green);line-height:1}
+.big-num div span{color:var(--muted);font-size:.92rem}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#inici" aria-label="Centx100 Laietà"><img src="../img/logo.png" alt="Centx100 Laietà" width="76" height="44"></a>
+    <a class="brand" href="#inici" aria-label="Centx100 Laietà"><img src="../img/logo.png" alt="Centx100 Laietà" width="1200" height="696"></a>
     <nav class="nav" id="nav">
       <a href="#menu-dia">Menú del día</a>
       <a href="#carta">Carta</a>
@@ -126,6 +193,18 @@ h2{font-size:clamp(2rem,4.4vw,3.3rem)}
   </div>
 </section>
 
+<section class="award" aria-label="Premio">
+  <div class="wrap">
+    <img class="reveal" src="../img/premi.jpg" alt="Diploma de ganador del Concurs de Tapes per les Corts, edición 2026" loading="lazy" width="1080" height="1080">
+    <div class="reveal">
+      <span class="eyebrow">Mayo de 2026</span>
+      <h2>Ganadores del Concurso de Tapas de Les Corts</h2>
+      <p class="lead" style="color:#3b3324">El Centx100 Laietà ganó la edición 2026 del Concurs de Tapes per les Corts, organizado por el Distrito. Un reconocimiento al trabajo de cada día en la cocina.</p>
+      <a class="btn btn-main" style="background:#1e3a2f;color:#fff" href="#carta">Prueba nuestras tapas</a>
+    </div>
+  </div>
+</section>
+
 <section id="menu-dia">
   <div class="wrap split">
     <div class="reveal">
@@ -140,6 +219,23 @@ h2{font-size:clamp(2rem,4.4vw,3.3rem)}
       <div id="mdd-body">
         <div class="demo"><b>Espacio para el menú del día</b>Aquí aparecerán los platos de hoy, el precio y lo que incluye. Se cargan del archivo <code>menu-del-dia.json</code>, que el restaurante puede actualizar desde el móvil.</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0" aria-label="Platos del menú diario">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">De nuestro menú diario</span><h2>Cocina de producto, como en casa</h2></div>
+      <p class="lead">Algunos de los platos que han pasado por el menú: brasa, guisos de toda la vida y ensaladas con producto fresco. Cada día cambia.</p>
+    </div>
+    <div class="dishes">
+      <figure class="dish reveal"><img src="../img/churrasco.jpg" alt="Churrasco a la brasa con chimichurri" loading="lazy" width="1080" height="1350"><figcaption>Churrasco con chimichurri<span>Corte de carne a la brasa, de sabor intenso.</span></figcaption></figure>
+      <figure class="dish reveal"><img src="../img/botifarra.jpg" alt="Butifarra con setas" loading="lazy" width="1080" height="1350"><figcaption>Butifarra con setas<span>Un homenaje al producto de casa.</span></figcaption></figure>
+      <figure class="dish reveal"><img src="../img/brao.jpg" alt="Codillo al horno con patata" loading="lazy" width="1080" height="1350"><figcaption>Codillo al horno<span>Tierno, meloso y dorado.</span></figcaption></figure>
+      <figure class="dish reveal"><img src="../img/entrecot.jpg" alt="Entrecot con patata al rescoldo, tomate y pimientos del Padrón" loading="lazy" width="1080" height="1350"><figcaption>Entrecot con patata al rescoldo<span>Con tomate provenzal y pimientos del Padrón.</span></figcaption></figure>
+      <figure class="dish reveal"><img src="../img/amanida.jpg" alt="Ensalada con aguacate y frutos secos" loading="lazy" width="1080" height="1350"><figcaption>Ensaladas de producto fresco<span>Para empezar ligero.</span></figcaption></figure>
+      <figure class="dish reveal"><img src="../img/torrezno.jpg" alt="Torrezno de Soria cortado sobre pizarra" loading="lazy" width="1080" height="1350"><figcaption>Torrezno de Soria<span>Un bocado castellano con carácter.</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -221,6 +317,108 @@ h2{font-size:clamp(2rem,4.4vw,3.3rem)}
   </div>
 </section>
 
+<section class="esm" id="esmorzars">
+  <div class="wrap">
+    <img class="reveal" src="../img/esmorzar.jpg" alt="Tortilla abierta con jamón de bellota y pimientos del Padrón" loading="lazy" width="1080" height="1350">
+    <div class="reveal">
+      <span class="eyebrow">Desde las 8 de la mañana</span>
+      <h2>Desayunos de tenedor</h2>
+      <p class="lead">Hay pocos placeres tan auténticos como un buen desayuno de tenedor. Cada día os esperamos bien temprano en el Laietà.</p>
+      <div class="star"><b>La Laietà</b>Tortilla abierta de patata y cebolla, jamón de bellota D.O., pimientos del Padrón, pan de coca y tomate para untar.</div>
+      <h3 class="mini">Platillos</h3>
+      <ul class="list2">
+        <li>Los callos</li>
+        <li>Cap i pota con samfaina</li>
+        <li>Butifarra con judías y panceta</li>
+        <li>Tiras de solomillo de ternera salteadas con verduritas y foie</li>
+        <li>Entrecot a la parrilla fileteado con patata al rescoldo y tomate provenzal (2 personas)</li>
+        <li>Manitas de cerdo con caracoles</li>
+        <li>Garbanzos con chipirones</li>
+        <li>Alubias con almejas y piparra</li>
+        <li>Morro de bacalao a la llauna con judías</li>
+        <li>Morro de bacalao a la muselina de alioli</li>
+        <li>Salteado de sepia, calamares y chipirones</li>
+        <li>Caracoles a la catalana</li>
+        <li>Carrillera de cerdo al horno con salsa barbacoa</li>
+        <li>Pulpitos encebollados</li>
+      </ul>
+      <h3 class="mini">Huevos</h3>
+      <ul class="list2">
+        <li>Combinado de tortillas con pan de coca con tomate</li>
+        <li>Benedict: huevos poché sobre tostada, panceta, espinacas, salsa holandesa y patata al horno</li>
+        <li>Fritos con panceta a baja temperatura</li>
+        <li>Revueltos con jamón de bellota o salmón gravlax</li>
+      </ul>
+      <p class="small muted" style="margin-top:16px">Precios en la carta de desayunos del restaurante.</p>
+    </div>
+  </div>
+</section>
+
+<section class="night" id="nit">
+  <div class="wrap">
+    <div class="brunch">
+      <div class="reveal">
+        <span class="eyebrow" style="color:#f0c27a">Para las mañanas sin prisa</span>
+        <h2>Brunch</h2>
+        <p class="lead">Un menú cerrado para compartir con calma, con zumos y cafés incluidos.</p>
+      </div>
+      <div class="bcard reveal">
+        <span class="pp">33,95 €</span> <span class="muted">por persona</span>
+        <ol>
+          <li><b>Platito de entrante</b><small>Poke de quinoa con verduritas, o timbal de tomate, burrata y rúcula</small></li>
+          <li><b>Huevos</b><small>Huevos escalfados con foie, o huevos benedictine</small></li>
+          <li><b>Principal</b><small>Salmón marinado en tostada con aguacate, o medallones de ternera con patata libanesa y ensalada turca</small></li>
+          <li><b>Para beber</b><small>Jarra de zumo de naranja y jengibre y jarra de batido de yogur con frutos rojos y menta. Cafés.</small></li>
+        </ol>
+      </div>
+    </div>
+    <div class="sec-head">
+      <div><span class="eyebrow" style="color:#f0c27a">Cuando oscurece</span><h2>Carta de noche</h2></div>
+      <p class="lead">Hamburguesas, pinsas, bocadillos calientes y bagels para cenar en la terraza.</p>
+    </div>
+    <div class="cats">
+      <div class="cat reveal"><h3>Hamburguesas</h3>
+        <p><b>Americana</b> · ternera de Angus, huevo, cebolla confitada, beicon y mayonesa</p>
+        <p><b>Mexicana</b> · carne mixta, tomate, cheddar, cebolla morada y guacamole</p>
+        <p><b>Pollo</b> · pechuga de pollo, espinacas, brie y salsa rosa</p>
+        <p><b>Vegetal</b> · de verduras y legumbres, champiñones, cebolla confitada y carpaccio de tomate</p></div>
+      <div class="cat reveal"><h3>Pan pinsa</h3>
+        <p><b>Alpina</b> · bresaola, tomates secos, aceitunas negras y alcachofas</p>
+        <p><b>Genovesa</b> · mozzarella de búfala, pesto genovés y cebolla morada confitada</p>
+        <p><b>Dynamic</b> · guanciale, stracciatella, crema de parmesano y trufa negra</p>
+        <p><b>Laietà</b> · jamón york, emmental y huevo poché</p></div>
+      <div class="cat reveal"><h3>Molde caliente</h3>
+        <p><b>Jamón dulce y cheddar</b> · con huevo a la plancha</p>
+        <p><b>Jamón ibérico</b> · gorgonzola y virutas de trufa</p>
+        <p><b>Cuatro quesos</b> · brie, roquefort, emmental y cheddar</p>
+        <p><b>Roastbeef</b> · de ternera, cebolla, emmental, beicon y huevo poché</p></div>
+      <div class="cat reveal"><h3>Bagels</h3>
+        <p><b>Salmón</b> · espinacas, queso fresco y arándanos</p>
+        <p><b>Pulled pork</b> · cheddar, encurtidos y huevo duro picado</p>
+        <p><b>Escalivada</b> · rulo de cabra fundido y hummus</p></div>
+      <div class="cat reveal"><h3>Viena y krek</h3>
+        <p><b>Frankfurt americano</b> · cebolla, beicon, queso, mostaza y kétchup</p>
+        <p><b>Sleepy Joe</b> · carne picada con salsa barbacoa, cebolla encurtida y gravy</p>
+        <p><b>Chivito</b> · ternera, york, queso, huevo duro, aceitunas, lechuga y mayonesa</p>
+        <p><b>Nostrum</b> · escalivada, carpaccio de bacalao y olivada</p></div>
+      <div class="cat reveal"><h3>Mollete y pita</h3>
+        <p><b>Calamares</b> · a la andaluza, chips de nori y mayonesa de wasabi</p>
+        <p><b>Campero malagueño</b> · pollo, york, queso, lechuga, tomate, huevo duro y mayonesa</p>
+        <p><b>Gyrios</b> · pollo, espinacas, cebolla, feta y yogur</p>
+        <p><b>Líbano</b> · hummus, tartar de calabacín, tomate seco y maíz</p></div>
+    </div>
+    <div class="brunch" style="margin:clamp(56px,8vw,90px) 0 0">
+      <img class="reveal" src="../img/coctel.jpg" alt="Brindis con cócteles en la terraza" loading="lazy" style="border-radius:20px;aspect-ratio:4/5;object-fit:cover;width:100%;max-height:520px" width="1067" height="1600">
+      <div class="reveal">
+        <span class="eyebrow" style="color:#f0c27a">Vermutería</span>
+        <h2>Vermut y cócteles al fresco</h2>
+        <p class="lead">¿Calor? Te la bajamos con un cóctel. Combinados con Fever-Tree para la hora del vermut o para alargar la noche.</p>
+        <div class="chips"><span>London Mule</span><span>Sicilian Lemonade Fizz</span><span>Dark and Stormy</span><span>Ron Cooler</span><span>Ginger Mojito</span><span>Whisky Cooler</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section aria-label="Fotos">
   <div class="wrap">
     <div class="gal reveal">
@@ -246,6 +444,51 @@ h2{font-size:clamp(2rem,4.4vw,3.3rem)}
       <div class="btns">
         <a class="btn btn-main" href="mailto:centx100laieta@globalbarcelona.es?subject=Menú%20para%20un%20grupo">Pide un menú para tu grupo</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="pica-pica" style="padding-top:clamp(56px,8vw,100px)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Para grupos</span><h2>Fórmula picoteo</h2></div>
+      <p class="lead">Elegid cuántas degustaciones queréis y nosotros las vamos sacando al centro de la mesa. La bebida se cobra aparte, según consumo.</p>
+    </div>
+    <div class="pp-table reveal">
+      <div><b>28,95 €</b><span>6 degustaciones / persona</span></div>
+      <div><b>32,95 €</b><span>8 degustaciones / persona</span></div>
+      <div><b>36,95 €</b><span>10 degustaciones / persona</span></div>
+      <div><b>40,95 €</b><span>12 degustaciones / persona</span></div>
+    </div>
+    <h3 class="mini">Algunas de las degustaciones</h3>
+    <div class="chips reveal">
+      <span>Pimientos del Padrón</span><span>Nachos con guacamole</span><span>Ensaladilla rusa</span><span>Patatas bravas</span><span>Huevos escalfados con holandesa y beicon</span><span>Tabla de jamón de bellota</span><span>Embutidos ibéricos</span><span>Surtido de quesos</span><span>Surtido de tortillas</span><span>Surtido de croquetas</span><span>Delicias de camembert</span><span>Tatin de escalivada</span><span>Hummus de garbanzos</span><span>Salteado de tofu, edamame y shiitake</span><span>Espárragos trigueros con brie</span><span>Crujientes de pollo</span><span>Mini hamburguesas con cheddar</span><span>Carpaccio de buey</span><span>Anchoas del Cantábrico</span><span>Esqueixada de bacalao</span><span>Pan bao con salmón gravlax</span><span>Pulpo a la gallega</span><span>Mejillones al vapor</span><span>Gambas al ajillo</span><span>Calamares a la romana o a la andaluza</span><span>Chipirones con aceite de tinta</span>
+    </div>
+    <h3 class="mini" style="margin-top:44px">A lo largo del año</h3>
+    <div class="year">
+      <div class="reveal"><b>Calçotadas</b><span>Temporada de calçots en la Pérgola del club, con nuestro romesco. Calçotada popular abierta a todo el mundo.</span></div>
+      <div class="reveal"><b>San Juan</b><span>Menú especial para la verbena.</span></div>
+      <div class="reveal"><b>Conciertos y paellas</b><span>Música en directo y paellas en la terraza: síguelo en Instagram.</span></div>
+      <div class="reveal"><b>Navidad</b><span>Cenas de empresa, San Esteban, Nochevieja, Año Nuevo, Reyes y comida para llevar.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="us" id="qui-som">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Quiénes somos</span><h2>Una casa de familia</h2></div>
+      <p class="lead">El Centx100 Laietà forma parte de Global Grup, un grupo de trabajo de raíz completamente familiar. Hasta tres generaciones han hecho crecer el negocio, y también llevan el restaurante Dynamic, en la calle Londres, 65.</p>
+    </div>
+    <div class="big-num reveal">
+      <div><b>3</b><span>generaciones</span></div>
+      <div><b>14</b><span>personas en el equipo</span></div>
+      <div><b>7</b><span>son de la familia</span></div>
+    </div>
+    <div class="pillars">
+      <div class="reveal"><h3 style="font-size:1.35rem">Implicación</h3><p class="muted" style="margin:0">Máxima profesionalidad con absoluta implicación personal en la gestión.</p></div>
+      <div class="reveal"><h3 style="font-size:1.35rem">Evolución</h3><p class="muted" style="margin:0">Evolución continua, adaptándonos a las nuevas formas de comer y de hacer.</p></div>
+      <div class="reveal"><h3 style="font-size:1.35rem">Producto</h3><p class="muted" style="margin:0">Cuidado del producto para ofrecer la mejor relación calidad-precio.</p></div>
     </div>
   </div>
 </section>
@@ -313,6 +556,27 @@ h2{font-size:clamp(2rem,4.4vw,3.3rem)}
       <p>Club Esportiu Laietà<br>C/ Pintor Ribalta, 2–8 · 08028 Barcelona</p>
       <iframe class="map" title="Mapa" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=2.1117%2C41.3762%2C2.1197%2C41.3811&amp;layer=mapnik&amp;marker=41.37865%2C2.11575"></iframe>
       <p style="margin-top:12px"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Centx100%20Laieta%2C%20Carrer%20Pintor%20Ribalta%202%2C%20Barcelona" target="_blank" rel="noopener">Abrir la ruta en Google Maps →</a></p>
+      <div class="transit" style="margin-top:18px">
+        <div class="tr"><span class="ic">M</span><span class="t"><b>Collblanc</b><small><span class="ln l5">L5</span><span class="ln l9">L9 Sud</span></small></span><span class="min">≈ 5 min</span></div>
+        <div class="tr"><span class="ic">M</span><span class="t"><b>Ernest Lluch</b><small><span class="ln l5">L5</span></small></span><span class="min">≈ 6 min</span></div>
+        <div class="tr"><span class="ic">BUS</span><span class="t"><b>Cardenal Reig</b><small><span class="ln b">54</span><span class="ln b">D20</span><span class="ln b">H8</span><span class="ln b">N3</span></small></span><span class="min">≈ 2 min</span></div>
+        <div class="tr"><span class="ic">BICI</span><span class="t"><b>Bicing 307</b><small>Pintor Ribalta / Av. Xile</small></span><span class="min">≈ 3 min</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="narrow">
+    <span class="eyebrow">Dudas</span>
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq" style="margin-top:24px">
+      <details><summary>¿Cómo puedo reservar mesa?</summary><div class="a"><p>Por WhatsApp al 640 174 553, por teléfono al 93 448 61 19 o por correo a centx100laieta@globalbarcelona.es. También puedes usar el formulario de esta página.</p></div></details>
+      <details><summary>¿Hacéis menú del día los festivos?</summary><div class="a"><p>Sí: el menú se hace los días laborables y los festivos. El restaurante sirve comidas de 13:00 a 16:00 y, de lunes a sábado, cenas de 20:00 a 23:00.</p></div></details>
+      <details><summary>¿A qué hora se puede desayunar?</summary><div class="a"><p>El bar abre a las 8:00 cada día, también domingos y festivos. Los desayunos de tenedor se hacen desde primera hora.</p></div></details>
+      <details><summary>¿Hacéis menús para grupos y celebraciones?</summary><div class="a"><p>Sí. Está la fórmula picoteo (de 6 a 12 degustaciones, desde 28,95 € por persona) y menús a medida para cualquier evento. Escríbenos y te explicamos las opciones.</p></div></details>
+      <details><summary>¿Dónde estáis exactamente?</summary><div class="a"><p>Dentro del Club Esportiu Laietà, en la calle Pintor Ribalta, 2–8. El metro más cercano es Collblanc (L5 y L9 Sud), a unos cinco minutos a pie.</p></div></details>
+      <details><summary>¿Tenéis terraza?</summary><div class="a"><p>Sí, una terraza bajo los árboles, abierta de 8:00 a 23:30 (domingos y festivos, hasta las 21:30).</p></div></details>
     </div>
   </div>
 </section>
@@ -321,7 +585,7 @@ h2{font-size:clamp(2rem,4.4vw,3.3rem)}
 <footer class="foot">
   <div class="wrap">
     <div>
-      <a class="brand" href="#inici"><img src="../img/logo.png" alt="Centx100 Laietà" width="90" height="52"></a>
+      <a class="brand" href="#inici"><img src="../img/logo.png" alt="Centx100 Laietà" width="1200" height="696"></a>
       <p style="margin-top:14px">C/ Pintor Ribalta, 2–8 · 08028 Barcelona<br>93 448 61 19 · 640 174 553</p>
     </div>
     <div>

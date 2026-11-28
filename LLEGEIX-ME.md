@@ -9,6 +9,10 @@ Restaurant del Club Esportiu Laietà, C/ Pintor Ribalta 2–8, 08028. Tel. 93 44
 - Web actual centx100laieta.cat (horaris, contacte, PDF de cartes i fotos de la terrassa)
 - Carta de tapes transcrita del PDF Tapes-web.pdf (2022), amb els preus tal com surten al PDF
 - Foto de portada: fitxa de Google Maps
+- Instagram @centx100laieta: premi del Concurs de Tapes per les Corts 2026, calçotada popular, fotos de plats del menú diari i destacats (concerts, paella)
+- Brunch (33,95 €), carta de nit, esmorzars de forquilla i fórmula pica-pica (28,95–40,95 €): PDF de la web actual. Als esmorzars i la carta de nit no hi posem preus perquè el PDF no deixa aparellar-los amb seguretat
+- Qui som: pàgina «Global grup» (3 generacions, 14 persones, restaurant Dynamic al c/ Londres 65)
+- Transport (metro, bus i Bicing): parades d'OpenStreetMap; els minuts a peu són aproximats (80 m per minut)
 
 No s'ha inventat res: ni preus, ni horaris, ni opinions. El que falta surt a la web com a espai pendent o amb un enllaç per trucar.
 
@@ -18,6 +22,8 @@ No s'ha inventat res: ni preus, ni horaris, ni opinions. El que falta surt a la 
 - [ ] Passar a la web les altres cartes (esmorzars de forquilla, brunch, nit, vermuteria), ara enllaçades als PDF
 - [ ] Fotos dels plats
 - [ ] Avís legal, privacitat i galetes
+- [ ] Confirmar preus del brunch i del pica-pica (PDF del 2022)
+- [ ] Confirmar que es continuen fent calçotades, Sant Joan, concerts i paelles
 
 ## Com editar-la
 - El text és a `src/pagina.html`, amb les dues llengües juntes: `[[text en català||texto en castellano]]`.
