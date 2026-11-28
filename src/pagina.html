@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="{{LANG}}" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[[Centx100 Laietà · Restaurant i terrassa a Les Corts||Centx100 Laietà · Restaurante y terraza en Les Corts]]</title>
+<meta name="description" content="[[Restaurant i cafeteria del Club Esportiu Laietà, a Les Corts. Tapes, menú del dia, terrassa entre arbres i menús per a grups. Reserva per WhatsApp o telèfon.||Restaurante y cafetería del Club Esportiu Laietà, en Les Corts. Tapas, menú del día, terraza entre árboles y menús para grupos. Reserva por WhatsApp o teléfono.]]">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="ca" href="{{R}}./">
+<link rel="alternate" hreflang="es" href="{{R}}es/">
+<meta name="theme-color" content="#1e3a2f">
+<link rel="icon" href="{{R}}img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{R}}assets/base.css">
+<style>
+:root{--bg:#f5f2ea;--surface:#fffdf8;--ink:#1d2a22;--muted:#5d6a60;--line:#ddd6c6;--accent:#c98a2b;--accent-ink:#1d1a12;--green:#1e3a2f;--radius:16px;--font-display:'Fraunces',Georgia,serif;--font-body:'Outfit',system-ui,sans-serif;--display-weight:600}
+.brand img{height:44px}
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;padding:0;overflow:hidden;background:var(--green)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:zoom 18s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none;transform:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,22,.15) 0%,rgba(15,30,22,.35) 45%,rgba(12,24,18,.88) 100%)}
+.hero .wrap{position:relative;z-index:1;padding:120px 0 56px}
+.hero h1{font-size:clamp(2.5rem,6.4vw,5.2rem);max-width:13ch;margin-bottom:18px}
+.hero h1 em{font-style:italic;color:#f0c27a}
+.hero p{font-size:clamp(1.05rem,1.7vw,1.3rem);max-width:46ch;opacity:.92;margin-bottom:28px}
+.hero .btn-line{color:#fff}
+.hero .btn-line:hover{background:#fff;color:var(--green);border-color:#fff}
+.facts{background:var(--green);color:#efe9da;padding:0}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.facts div{padding:26px 24px;border-left:1px solid rgba(255,255,255,.12)}
+.facts div:first-child{border-left:0}
+.facts b{display:block;font-family:var(--font-display);font-size:1.2rem;color:#fff;font-weight:600}
+@media (max-width:760px){.facts .wrap{grid-template-columns:1fr}.facts div{border-left:0;border-top:1px solid rgba(255,255,255,.12);padding:18px 0}.facts div:first-child{border-top:0}}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+h2{font-size:clamp(2rem,4.4vw,3.3rem)}
+/* Menú del dia */
+.mdd{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,4vw,40px);box-shadow:0 30px 60px -40px rgba(30,58,47,.45);position:relative}
+.mdd .date{font-weight:600;color:var(--accent);margin-bottom:6px}
+.mdd .date::first-letter{text-transform:uppercase}
+.mdd h3{font-size:1.7rem;margin-bottom:18px}
+.mdd .grp{margin-bottom:18px}
+.mdd .grp h4{font-family:var(--font-body);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.mdd .grp ul{list-style:none;padding:0;margin:0}
+.mdd .grp li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.mdd .price{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);padding-top:14px;margin-top:8px;font-weight:700}
+.mdd .price span:last-child{font-family:var(--font-display);font-size:1.8rem}
+.demo{border:2px dashed var(--accent);border-radius:14px;padding:18px 20px;background:rgba(201,138,43,.08);font-size:.95rem}
+.demo b{display:block;margin-bottom:4px}
+/* Carta */
+.carta{background:var(--surface);border-block:1px solid var(--line)}
+.carta-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.menu-cols{columns:2;column-gap:56px}
+.menu-cols li{break-inside:avoid}
+@media (max-width:760px){.menu-cols{columns:1}}
+.more{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.more a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:500;font-size:.92rem;background:var(--bg)}
+.more a:hover{border-color:var(--ink)}
+/* Galeria */
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}
+.gal a{border-radius:14px;overflow:hidden;display:block}
+.gal a:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal a:hover img{transform:scale(1.04)}
+@media (max-width:760px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}.gal a:first-child{grid-column:span 2;grid-row:auto}}
+/* Esdeveniments */
+.events{background:var(--green);color:#efe9da}
+.events h2{color:#fff}
+.events .lead{color:#c9d3c8}
+.events img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.events ul{padding-left:1.1em;margin:0 0 24px}
+.events li{margin:6px 0}
+/* Horari i reserva */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:860px){.cards{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card h3{font-size:1.3rem;margin-bottom:12px}
+.reserva{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px)}
+@media (max-width:900px){.reserva{grid-template-columns:1fr}}
+.chan{display:grid;gap:12px;margin-top:20px}
+.chan a{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:var(--surface)}
+.chan a:hover{border-color:var(--ink)}
+.chan svg{width:26px;height:26px;color:var(--accent);flex:none}
+.chan small{display:block;color:var(--muted)}
+.foot{background:#16261e;color:#c9d3c8;border:0}
+.foot .brand img{filter:invert(1);height:52px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inici" aria-label="Centx100 Laietà"><img src="{{R}}img/logo.png" alt="Centx100 Laietà" width="76" height="44"></a>
+    <nav class="nav" id="nav">
+      <a href="#menu-dia">[[Menú del dia||Menú del día]]</a>
+      <a href="#carta">[[Carta||Carta]]</a>
+      <a href="#grups">[[Grups||Grupos]]</a>
+      <a href="#horari">[[Horari||Horario]]</a>
+      <a href="#reserva">[[Reserva||Reserva]]</a>
+    </nav>
+    <div class="lang">[[<span>CA</span><a href="{{ALT}}" hreflang="es">ES</a>||<a href="{{ALT}}" hreflang="ca">CA</a><span>ES</span>]]</div>
+    <button class="burger" aria-controls="nav" aria-expanded="false" aria-label="Menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="inici">
+<section class="hero">
+  <img src="{{R}}img/terrassa.jpg" alt="[[La terrassa del Centx100 Laietà plena de gent sota els arbres||La terraza del Centx100 Laietà llena de gente bajo los árboles]]" fetchpriority="high" width="596" height="530">
+  <div class="wrap">
+    <span class="eyebrow" style="color:#f0c27a">Club Esportiu Laietà · Les Corts</span>
+    <h1>[[Una terrassa entre <em>arbres</em> al mig de Les Corts||Una terraza entre <em>árboles</em> en pleno Les Corts]]</h1>
+    <p>[[Restaurant i cafeteria del Club Esportiu Laietà. Tapes per compartir, menú del dia i menús a mida per a grups.||Restaurante y cafetería del Club Esportiu Laietà. Tapas para compartir, menú del día y menús a medida para grupos.]]</p>
+    <div class="btns">
+      <a class="btn btn-main" href="#reserva">[[Reserva taula||Reserva mesa]]</a>
+      <a class="btn btn-line" href="#carta">[[Veure la carta||Ver la carta]]</a>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="[[En resum||En resumen]]">
+  <div class="wrap">
+    <div><b>[[Bar i terrassa cada dia||Bar y terraza cada día]]</b>[[Des de les 8:00 del matí||Desde las 8:00 de la mañana]]</div>
+    <div><b>[[Menú del dia||Menú del día]]</b>[[Dies feiners i festius||Días laborables y festivos]]</div>
+    <div><b>[[Grups i celebracions||Grupos y celebraciones]]</b>[[Menús personalitzats||Menús personalizados]]</div>
+  </div>
+</section>
+
+<section id="menu-dia">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">[[Cada dia, sense PDF||Cada día, sin PDF]]</span>
+      <h2>[[El menú del dia, llegible al mòbil||El menú del día, legible en el móvil]]</h2>
+      <p class="lead">[[Primers, segons i postres a la vista, sense haver de descarregar res. L'equip el canvia des del mòbil en un minut i surt aquí a l'instant.||Primeros, segundos y postres a la vista, sin tener que descargar nada. El equipo lo cambia desde el móvil en un minuto y aparece aquí al instante.]]</p>
+      <p class="muted">[[Restaurant: de 13:00 a 16:00 i de 20:00 a 23:00. Diumenges, de 13:00 a 16:00.||Restaurante: de 13:00 a 16:00 y de 20:00 a 23:00. Domingos, de 13:00 a 16:00.]]</p>
+    </div>
+    <div class="mdd reveal" id="mdd" data-lang="{{LANG}}">
+      <p class="date" id="mdd-date"></p>
+      <h3>[[Menú d'avui||Menú de hoy]]</h3>
+      <div id="mdd-body">
+        <div class="demo"><b>[[Espai per al menú del dia||Espacio para el menú del día]]</b>[[Aquí hi sortiran els plats d'avui, el preu i què inclou. Es carreguen del fitxer <code>menu-del-dia.json</code>, que el restaurant pot actualitzar des del mòbil.||Aquí aparecerán los platos de hoy, el precio y lo que incluye. Se cargan del archivo <code>menu-del-dia.json</code>, que el restaurante puede actualizar desde el móvil.]]</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="carta" id="carta">
+  <div class="wrap">
+    <div class="carta-head">
+      <div>
+        <span class="eyebrow">[[Per compartir||Para compartir]]</span>
+        <h2>[[Carta de tapes||Carta de tapas]]</h2>
+      </div>
+      <p class="muted small" style="max-width:38ch;margin:0">[[Preus en euros segons la carta publicada pel restaurant.||Precios en euros según la carta publicada por el restaurante.]]</p>
+    </div>
+    <div data-tabs>
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="t1" aria-selected="true">[[Les imprescindibles||Las imprescindibles]]</button>
+        <button role="tab" data-tab="t2" aria-selected="false">[[De la terra||De la tierra]]</button>
+        <button role="tab" data-tab="t3" aria-selected="false">[[Vegetals i altres||Vegetales y otros]]</button>
+        <button role="tab" data-tab="t4" aria-selected="false">[[Del mar||Del mar]]</button>
+        <button role="tab" data-tab="t5" aria-selected="false">[[Ibèrics i formatges||Ibéricos y quesos]]</button>
+      </div>
+      <ul class="menu-list menu-cols" data-panel="t1">
+        <li><span class="n">[[Les croquetes||Las croquetas]]</span><span class="p">6,00</span><span class="x">[[Pollastre, pernil, gambes o bacallà||Pollo, jamón, gambas o bacalao]]</span></li>
+        <li><span class="n">[[Les braves||Las bravas]]</span><span class="p">4,95</span><span class="x">[[Salsa brava, allioli o romesco||Salsa brava, alioli o romesco]]</span></li>
+        <li><span class="n">[[Nachos Laietà||Nachos Laietà]]</span><span class="p">6,95</span><span class="x">[[Nachos, guacamole i formatge cheddar||Nachos, guacamole y queso cheddar]]</span></li>
+        <li><span class="n">[[Esqueixada de bacallà||Esqueixada de bacalao]]</span><span class="p">7,95</span></li>
+        <li><span class="n">[[Les amanides||Las ensaladillas]]</span><span class="p">5,90</span><span class="x">[[Russa, de tomàquet i formatge fresc, de pollastre amb pinya, de pollastre amb formatge o de cranc i gambetes||Rusa, de tomate y queso fresco, de pollo con piña, de pollo con queso o de cangrejo y gambitas]]</span></li>
+        <li><span class="n">[[Les crestes de tonyina||Las crestas de atún]]</span><span class="p">7,00</span><span class="x">[[«Empanadillas» amb ou dur i tomàquet||Empanadillas con huevo duro y tomate]]</span></li>
+        <li><span class="n">[[Els cruixents de pollastre||Los crujientes de pollo]]</span><span class="p">6,95</span><span class="x">[[Tipus fingers||Tipo fingers]]</span></li>
+      </ul>
+      <ul class="menu-list menu-cols" data-panel="t2" hidden>
+        <li><span class="n">[[«Flamenquines» de pernil i formatge||Flamenquines de jamón y queso]]</span><span class="p">6,50</span><span class="x">[[Opció amb gorgonzola, +1||Opción con gorgonzola, +1]]</span></li>
+        <li><span class="n">[[Xistorra||Chistorra]]</span><span class="p">6,50</span></li>
+        <li><span class="n">[[Llom d'orsa amb pebrots del padró||Lomo de orza con pimientos del padrón]]</span><span class="p">8,75</span></li>
+        <li><span class="n">[[Saltat de filet de vedella amb verdures i salsa de soja||Salteado de solomillo de ternera con verduras y salsa de soja]]</span><span class="p">8,95</span></li>
+        <li><span class="n">[[Dauets de pulled pork amb encurtits casolans||Dados de pulled pork con encurtidos caseros]]</span><span class="p">9,95</span></li>
+        <li><span class="n">[[Aletes de pollastre amb amaniment cajun||Alitas de pollo con aliño cajún]]</span><span class="p">8,75</span></li>
+        <li><span class="n">[[«Causa limeña»||Causa limeña]]</span><span class="p">7,75</span></li>
+        <li><span class="n">[[Morcilla amb ceba glacé||Morcilla con cebolla glaseada]]</span><span class="p">7,25</span></li>
+      </ul>
+      <ul class="menu-list menu-cols" data-panel="t3" hidden>
+        <li><span class="n">[[Tatin d'escalivada amb rul·lo de cabra fos||Tatin de escalivada con rulo de cabra fundido]]</span><span class="p">7,50</span></li>
+        <li><span class="n">[[Textures d'hummus, guacamole i tapenade||Texturas de hummus, guacamole y tapenade]]</span><span class="p">8,25</span></li>
+        <li><span class="n">[[Edamame, pernil de gla i oli de tòfona||Edamame, jamón de bellota y aceite de trufa]]</span><span class="p">8,25</span></li>
+        <li><span class="n">[[Ous potxé a baixa temperatura amb encenalls de gla (o dauets de foie)||Huevos poché a baja temperatura con virutas de bellota (o dados de foie)]]</span><span class="p">8,75</span></li>
+        <li><span class="n">[[Delícies de camembert amb melmelada de tomàquet||Delicias de camembert con mermelada de tomate]]</span><span class="p">7,50</span></li>
+        <li><span class="n">[[Timbal de tomàquet, burrata, olivada i oli d'alfàbrega||Timbal de tomate, burrata, olivada y aceite de albahaca]]</span><span class="p">7,25</span></li>
+        <li><span class="n">[[Cassoleta de provolone al forn||Cazuelita de provolone al horno]]</span><span class="p">7,75</span></li>
+        <li><span class="n">[[Xampinyons a l'allet||Champiñones al ajillo]]</span><span class="p">7,50</span></li>
+        <li><span class="n">[[«Papas» amb amaniment andalús||Papas aliñadas]]</span><span class="p">6,50</span></li>
+        <li><span class="n">[[Tàrtar de carbassó, chutney de bacó i parmesà||Tartar de calabacín, chutney de beicon y parmesano]]</span><span class="p">7,25</span></li>
+      </ul>
+      <ul class="menu-list menu-cols" data-panel="t4" hidden>
+        <li><span class="n">[[Seitons||Boquerones]]</span><span class="p">8,95</span></li>
+        <li><span class="n">[[Les anxoves del Cantàbric||Las anchoas del Cantábrico]]</span><span class="p">8,75</span></li>
+        <li><span class="n">[[Tàrtar de bacallà||Tartar de bacalao]]</span><span class="p">7,95</span></li>
+        <li><span class="n">[[Bacallà amb mojo||Bacalao con mojo]]</span><span class="p">8,50</span></li>
+        <li><span class="n">[[Mini carpaccio de salmó amb pa bao i guacamole||Mini carpaccio de salmón con pan bao y guacamole]]</span><span class="p">7,25</span></li>
+        <li><span class="n">[[Calamars a la romana||Calamares a la romana]]</span><span class="p">7,75</span></li>
+        <li><span class="n">[[Xipirons a l'andalusa||Chipirones a la andaluza]]</span><span class="p">9,95</span></li>
+        <li><span class="n">[[Gambes a l'allet||Gambas al ajillo]]</span><span class="p">10,50</span></li>
+        <li><span class="n">[[Cassoleta de musclos al vapor amb llorer i llima||Cazuelita de mejillones al vapor con laurel y lima]]</span><span class="p">8,25</span><span class="x">[[També amb romesco o a la marinera||También con romesco o a la marinera]]</span></li>
+        <li><span class="n">[[Pop a la gallega||Pulpo a la gallega]]</span><span class="p">19,95</span></li>
+      </ul>
+      <ul class="menu-list menu-cols" data-panel="t5" hidden>
+        <li><span class="n">[[Pernil de gla||Jamón de bellota]]</span><span class="p">11,95 · 23,50</span><span class="x">50 g · 100 g</span></li>
+        <li><span class="n">[[Assortiment d'ibèrics||Surtido de ibéricos]]</span><span class="p">11,95 · 23,50</span><span class="x">50 g · 100 g</span></li>
+        <li><span class="n">[[Assortiment de formatges||Surtido de quesos]]</span><span class="p">11,75 · 22,95</span><span class="x">50 g · 100 g</span></li>
+        <li><span class="n">[[Pa de coca de vidre||Pan de cristal]]</span><span class="p">2,50</span><span class="x">[[Per ració||Por ración]]</span></li>
+      </ul>
+    </div>
+    <div class="more">
+      <span class="muted small" style="align-self:center">[[Altres cartes (ara en PDF):||Otras cartas (ahora en PDF):]]</span>
+      <a href="https://centx100laieta.cat/wp-content/uploads/2022/03/ESMORZARS-DE-FORQUILLA-web.pdf" target="_blank" rel="noopener">[[Esmorzars de forquilla||Desayunos de tenedor]]</a>
+      <a href="https://centx100laieta.cat/wp-content/uploads/2022/03/Brunch.pdf" target="_blank" rel="noopener">Brunch</a>
+      <a href="https://centx100laieta.cat/wp-content/uploads/2022/03/Menu-Nit-Web-1.pdf" target="_blank" rel="noopener">[[Carta de nit||Carta de noche]]</a>
+      <a href="https://centx100laieta.cat/wp-content/uploads/2022/03/Vermuteria-1.pdf" target="_blank" rel="noopener">[[Vermuteria||Vermutería]]</a>
+    </div>
+  </div>
+</section>
+
+<section aria-label="[[Fotos||Fotos]]">
+  <div class="wrap">
+    <div class="gal reveal">
+      <a href="{{R}}img/arbres.jpg" data-lightbox><img src="{{R}}img/arbres.jpg" alt="[[La terrassa sota els plàtans en un dia de sol||La terraza bajo los plátanos en un día de sol]]" loading="lazy" width="1600" height="1200"></a>
+      <a href="{{R}}img/taules.jpg" data-lightbox><img src="{{R}}img/taules.jpg" alt="[[Taules parades a la terrassa||Mesas preparadas en la terraza]]" loading="lazy" width="1600" height="1067"></a>
+      <a href="{{R}}img/vespre.jpg" data-lightbox><img src="{{R}}img/vespre.jpg" alt="[[Sopar a la terrassa al vespre||Cena en la terraza al atardecer]]" loading="lazy" width="1600" height="1200"></a>
+      <a href="{{R}}img/sala.jpg" data-lightbox style="grid-column:span 2"><img src="{{R}}img/sala.jpg" alt="[[Taules llargues preparades per a un esdeveniment||Mesas largas preparadas para un evento]]" loading="lazy" width="1600" height="1067"></a>
+    </div>
+  </div>
+</section>
+
+<section class="events" id="grups">
+  <div class="wrap split">
+    <img class="reveal" src="{{R}}img/sala.jpg" alt="[[Espai preparat per a un àpat de grup||Espacio preparado para una comida de grupo]]" loading="lazy" width="1600" height="1067">
+    <div class="reveal">
+      <span class="eyebrow" style="color:#f0c27a">[[Grups i esdeveniments||Grupos y eventos]]</span>
+      <h2>[[Celebracions amb espai i natura||Celebraciones con espacio y naturaleza]]</h2>
+      <p class="lead">[[Tenim menús per a qualsevol tipus d'esdeveniment i els adaptem a cada grup: aniversaris, sopars d'empresa, calçotades o la festa de final de temporada del club.||Tenemos menús para cualquier tipo de evento y los adaptamos a cada grupo: cumpleaños, cenas de empresa, calçotadas o la fiesta de final de temporada del club.]]</p>
+      <ul>
+        <li>[[Proximitat, família, qualitat, espai i natura||Proximidad, familia, calidad, espacio y naturaleza]]</li>
+        <li>[[Terrassa i sala dins del Club Esportiu Laietà||Terraza y sala dentro del Club Esportiu Laietà]]</li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-main" href="mailto:centx100laieta@globalbarcelona.es?subject=[[Menú%20per%20a%20un%20grup||Menú%20para%20un%20grupo]]">[[Demana un menú per al teu grup||Pide un menú para tu grupo]]</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="horari">
+  <div class="wrap">
+    <span class="eyebrow">[[Quan obrim||Cuándo abrimos]]</span>
+    <h2>[[Horari||Horario]]</h2>
+    <div class="cards" style="margin-top:28px">
+      <div class="card reveal" data-hours="0=08:00-21:30; 1=08:00-23:30; 2=08:00-23:30; 3=08:00-23:30; 4=08:00-23:30; 5=08:00-23:30; 6=08:00-23:30">
+        <h3>[[Cafeteria i bar||Cafetería y bar]]</h3>
+        <p class="open-now" aria-live="polite"></p>
+        <div class="hours">
+          <div class="row"><span class="d">[[Dilluns a dissabte||Lunes a sábado]]</span><span class="h">8:00 – 23:30</span></div>
+          <div class="row" data-day="0"><span class="d">[[Diumenges i festius||Domingos y festivos]]</span><span class="h">8:00 – 21:30</span></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3>[[Restaurant||Restaurante]]</h3>
+        <div class="hours">
+          <div class="row"><span class="d">[[Migdia||Mediodía]]</span><span class="h">13:00 – 16:00</span></div>
+          <div class="row"><span class="d">[[Vespre||Noche]]</span><span class="h">20:00 – 23:00</span></div>
+          <div class="row" data-day="0"><span class="d">[[Diumenges||Domingos]]</span><span class="h">13:00 – 16:00</span></div>
+        </div>
+        <p class="small muted" style="margin:12px 0 0">[[Menú dies feiners i festius.||Menú días laborables y festivos.]]</p>
+      </div>
+      <div class="card reveal">
+        <h3>[[Terrassa||Terraza]]</h3>
+        <div class="hours">
+          <div class="row"><span class="d">[[Dilluns a dissabte||Lunes a sábado]]</span><span class="h">8:00 – 23:30</span></div>
+          <div class="row" data-day="0"><span class="d">[[Diumenges i festius||Domingos y festivos]]</span><span class="h">8:00 – 21:30</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reserva" style="padding-top:0">
+  <div class="wrap reserva">
+    <div class="reveal">
+      <span class="eyebrow">[[Reserves||Reservas]]</span>
+      <h2>[[Reserva la teva taula||Reserva tu mesa]]</h2>
+      <p class="lead">[[Digues-nos quants sereu i quan voleu venir. T'obrim el WhatsApp amb el missatge escrit.||Dinos cuántos seréis y cuándo queréis venir. Te abrimos WhatsApp con el mensaje escrito.]]</p>
+      <form class="form" data-to="wa:34640174553" data-intro="[[Hola! Voldria reservar taula al Centx100 Laietà.||¡Hola! Quería reservar mesa en el Centx100 Laietà.]]" style="margin-top:22px">
+        <div class="two">
+          <label>[[Nom||Nombre]]<input name="nom" required data-label="[[Nom||Nombre]]" autocomplete="name"></label>
+          <label>[[Persones||Personas]]<input name="persones" type="number" min="1" max="60" value="2" required data-label="[[Persones||Personas]]"></label>
+        </div>
+        <div class="two">
+          <label>[[Dia||Día]]<input name="dia" type="date" required data-label="[[Dia||Día]]"></label>
+          <label>[[Hora||Hora]]<input name="hora" type="time" required data-label="[[Hora||Hora]]"></label>
+        </div>
+        <label>[[On preferiu seure||Dónde preferís sentaros]]<select data-label="[[Preferència||Preferencia]]"><option>[[Terrassa||Terraza]]</option><option>[[Interior||Interior]]</option><option>[[M'és igual||Me da igual]]</option></select></label>
+        <button class="btn btn-main" type="submit">[[Envia la reserva per WhatsApp||Enviar la reserva por WhatsApp]]</button>
+      </form>
+    </div>
+    <div class="reveal">
+      <h3 style="font-size:1.5rem;margin-top:8px">[[O fes-ho com prefereixis||O hazlo como prefieras]]</h3>
+      <div class="chan">
+        <a href="https://wa.me/34640174553?text=[[Hola!%20Voldria%20reservar%20taula.||%C2%A1Hola!%20Quer%C3%ADa%20reservar%20mesa.]]" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg><span><b>WhatsApp</b><small>640 174 553</small></span></a>
+        <a href="tel:+34934486119"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span><b>[[Telèfon||Teléfono]]</b><small>93 448 61 19</small></span></a>
+        <a href="mailto:centx100laieta@globalbarcelona.es"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><b>[[Correu||Correo]]</b><small>centx100laieta@globalbarcelona.es</small></span></a>
+      </div>
+      <h3 style="font-size:1.5rem;margin-top:36px">[[Com arribar||Cómo llegar]]</h3>
+      <p>Club Esportiu Laietà<br>C/ Pintor Ribalta, 2–8 · 08028 Barcelona</p>
+      <iframe class="map" title="[[Mapa||Mapa]]" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=2.1117%2C41.3762%2C2.1197%2C41.3811&amp;layer=mapnik&amp;marker=41.37865%2C2.11575"></iframe>
+      <p style="margin-top:12px"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Centx100%20Laieta%2C%20Carrer%20Pintor%20Ribalta%202%2C%20Barcelona" target="_blank" rel="noopener">[[Obre la ruta a Google Maps →||Abrir la ruta en Google Maps →]]</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#inici"><img src="{{R}}img/logo.png" alt="Centx100 Laietà" width="90" height="52"></a>
+      <p style="margin-top:14px">C/ Pintor Ribalta, 2–8 · 08028 Barcelona<br>93 448 61 19 · 640 174 553</p>
+    </div>
+    <div>
+      <p><a href="https://www.instagram.com/centx100laieta/" target="_blank" rel="noopener">Instagram @centx100laieta</a><br><a href="mailto:centx100laieta@globalbarcelona.es">centx100laieta@globalbarcelona.es</a></p>
+      <p class="credit">© <span data-year></span> Centx100 Laietà · [[Web de proposta feta per||Web de propuesta hecha por]] <a href="https://sm2tek.com" target="_blank" rel="noopener">SM2TEK</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn-main" href="#reserva">[[Reserva||Reserva]]</a>
+  <a class="btn btn-line" href="#carta">[[Carta||Carta]]</a>
+  <a class="btn btn-line" href="tel:+34934486119" aria-label="[[Truca||Llama]]">[[Truca||Llama]]</a>
+</div>
+
+<script src="{{R}}assets/base.js" defer></script>
+<script>
+// Menú del dia: es llegeix de menu-del-dia.json (camp "actiu": true per mostrar-lo)
+(function () {
+  var box = document.getElementById('mdd'), L = box.getAttribute('data-lang');
+  var dt = document.getElementById('mdd-date');
+  dt.textContent = new Date().toLocaleDateString(L === 'es' ? 'es-ES' : 'ca-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+  fetch('{{R}}menu-del-dia.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (m) {
+    if (!m.actiu) return;
+    var t = m[L] || m.ca, esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var grp = function (tit, llista) { return llista && llista.length ? '<div class="grp"><h4>' + esc(tit) + '</h4><ul>' + llista.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>' : ''; };
+    var tt = L === 'es' ? ['Primeros', 'Segundos', 'Postres', 'Precio'] : ['Primers', 'Segons', 'Postres', 'Preu'];
+    document.getElementById('mdd-body').innerHTML = grp(tt[0], t.primers) + grp(tt[1], t.segons) + grp(tt[2], t.postres) +
+      (m.preu ? '<div class="price"><span>' + tt[3] + (t.inclou ? ' · <span class="muted" style="font-weight:400">' + esc(t.inclou) + '</span>' : '') + '</span><span>' + esc(m.preu) + '</span></div>' : '');
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "actiu": false,
+  "_com_funciona": "Posa actiu a true i omple els plats. ca = català, es = castellà. El preu és comú.",
+  "preu": "",
+  "ca": { "primers": [], "segons": [], "postres": [], "inclou": "Pa, beguda i postres o cafè" },
+  "es": { "primers": [], "segons": [], "postres": [], "inclou": "Pan, bebida y postre o café" }
+}
